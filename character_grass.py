@@ -99,7 +99,10 @@ def triangle_move():
 
 def rectangle_move():
     move_right(200)
-
+    move_up(400)
+    move_left(400)
+    move_down(400)
+    move_right(200)
     pass
 
 def circle_move():
